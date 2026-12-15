@@ -1,20 +1,12 @@
-#updated 
-from django.contrib import admin
-from .models import Profile
+import requests
 
-@admin.register(Profile)
-class ProfileAdmin(admin.ModelAdmin):
-    list_display = (
-        "user",
-        "role",
-        "organization_name",
-        "verification_status"
-    )
+url = "https://google.com"
 
-    list_filter = ("role", "verification_status")
-
-    search_fields = (
-        "user__username",
-        "user__email",
-        "organization_name"
-    )
+try:
+    response = requests.get(url)
+    if response.status_code == 200:
+        print("Website is UP")
+    else:
+        print("Website is DOWN")
+except:
+    print("Cannot connect")
