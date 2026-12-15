@@ -8,5 +8,5 @@ try:
         print("Website is UP")
     else:
         print("Website is DOWN")
-except Exception:
+except requests.RequestException:
     print("Cannot connect")
