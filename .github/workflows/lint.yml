@@ -1,0 +1,10 @@
+name: Auto Linter  # linter check for syntax,spellings,code,etc
+on:
+  push:
+    paths: "*.py"
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout/Clone the code
+      uses: actions/checkout@v7
