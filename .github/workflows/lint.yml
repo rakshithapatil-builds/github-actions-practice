@@ -8,3 +8,7 @@ jobs:
     steps:
     - name: Checkout/Clone the code
       uses: actions/checkout@v7
+    - name: Install linter
+      run: pip install ruff   #ruff is a python linter
+    - name: check the files for linting 
+      run: ruff check .
