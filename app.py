@@ -8,5 +8,5 @@ try:
         print("Website is UP")
     else:
         print("Website is DOWN")
-except:
+except Exception:
     print("Cannot connect")
