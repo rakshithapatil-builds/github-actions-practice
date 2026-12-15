@@ -9,4 +9,4 @@ try:
     else:
         print("Website is DOWN")
 except requests.RequestException:
-    print("Cannot connect")
+    print("Cannot connect Now Try Again")
